@@ -1,0 +1,5 @@
+Model,Requested_g,Actual_Groups,HL_Chi2,df,p_value,Small_Expected_Cells
+M1_Age_Sector,10,10,6.1746,8,0.6277,10/20
+M1_Age_Sector,8,8,4.2222,6,0.6466,6/16
+M2_Add_SES,10,10,5.3267,8,0.7222,10/20
+M2_Add_SES,8,8,5.9011,6,0.4344,7/16
