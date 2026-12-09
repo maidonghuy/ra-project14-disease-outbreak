@@ -1,0 +1,99 @@
+ID,Age,SES_Code,Sector_Code,Disease,Savings,SES_Label,Sector_Label,Disease_Label,Savings_Label
+1,33,1,1,0,1,High,Sector 1,No disease,Has savings account
+2,35,1,1,0,1,High,Sector 1,No disease,Has savings account
+3,6,1,1,0,0,High,Sector 1,No disease,No savings account
+4,60,1,1,0,1,High,Sector 1,No disease,Has savings account
+5,18,3,1,1,0,Low,Sector 1,Disease,No savings account
+6,26,3,1,0,0,Low,Sector 1,No disease,No savings account
+7,6,3,1,0,0,Low,Sector 1,No disease,No savings account
+8,31,2,1,1,1,Middle,Sector 1,Disease,Has savings account
+9,26,2,1,1,0,Middle,Sector 1,Disease,No savings account
+10,37,2,1,0,0,Middle,Sector 1,No disease,No savings account
+11,23,1,1,0,0,High,Sector 1,No disease,No savings account
+12,23,1,1,0,0,High,Sector 1,No disease,No savings account
+13,27,1,1,0,1,High,Sector 1,No disease,Has savings account
+14,9,1,1,1,1,High,Sector 1,Disease,Has savings account
+15,37,1,2,1,1,High,Sector 2,Disease,Has savings account
+16,22,1,2,1,1,High,Sector 2,Disease,Has savings account
+17,67,1,2,1,1,High,Sector 2,Disease,Has savings account
+18,8,1,2,0,1,High,Sector 2,No disease,Has savings account
+19,6,1,2,1,1,High,Sector 2,Disease,Has savings account
+20,15,1,2,1,1,High,Sector 2,Disease,Has savings account
+21,21,2,2,1,1,Middle,Sector 2,Disease,Has savings account
+22,32,2,2,1,1,Middle,Sector 2,Disease,Has savings account
+23,16,1,2,1,1,High,Sector 2,Disease,Has savings account
+24,11,2,2,0,0,Middle,Sector 2,No disease,No savings account
+25,14,3,2,0,0,Low,Sector 2,No disease,No savings account
+26,9,2,2,0,0,Middle,Sector 2,No disease,No savings account
+27,18,2,2,0,0,Middle,Sector 2,No disease,No savings account
+28,2,3,1,0,0,Low,Sector 1,No disease,No savings account
+29,61,3,1,0,1,Low,Sector 1,No disease,Has savings account
+30,20,3,1,0,0,Low,Sector 1,No disease,No savings account
+31,16,3,1,0,0,Low,Sector 1,No disease,No savings account
+32,9,2,1,0,0,Middle,Sector 1,No disease,No savings account
+33,35,2,1,0,1,Middle,Sector 1,No disease,Has savings account
+34,4,1,1,0,1,High,Sector 1,No disease,Has savings account
+35,44,3,2,0,0,Low,Sector 2,No disease,No savings account
+36,11,3,2,1,0,Low,Sector 2,Disease,No savings account
+37,3,2,2,0,1,Middle,Sector 2,No disease,Has savings account
+38,6,3,2,0,0,Low,Sector 2,No disease,No savings account
+39,17,2,2,1,0,Middle,Sector 2,Disease,No savings account
+40,1,3,2,0,1,Low,Sector 2,No disease,Has savings account
+41,53,2,2,1,1,Middle,Sector 2,Disease,Has savings account
+42,13,1,2,1,0,High,Sector 2,Disease,No savings account
+43,24,1,2,0,0,High,Sector 2,No disease,No savings account
+44,70,1,2,1,1,High,Sector 2,Disease,Has savings account
+45,16,3,2,1,1,Low,Sector 2,Disease,Has savings account
+46,12,2,2,0,1,Middle,Sector 2,No disease,Has savings account
+47,20,3,2,1,1,Low,Sector 2,Disease,Has savings account
+48,65,3,2,0,1,Low,Sector 2,No disease,Has savings account
+49,40,2,2,1,0,Middle,Sector 2,Disease,No savings account
+50,38,2,2,1,1,Middle,Sector 2,Disease,Has savings account
+51,68,2,2,1,1,Middle,Sector 2,Disease,Has savings account
+52,74,1,2,1,1,High,Sector 2,Disease,Has savings account
+53,14,1,2,1,1,High,Sector 2,Disease,Has savings account
+54,27,1,2,1,1,High,Sector 2,Disease,Has savings account
+55,31,1,2,0,1,High,Sector 2,No disease,Has savings account
+56,18,1,2,0,1,High,Sector 2,No disease,Has savings account
+57,39,1,2,0,0,High,Sector 2,No disease,No savings account
+58,50,1,2,0,1,High,Sector 2,No disease,Has savings account
+59,31,1,2,0,1,High,Sector 2,No disease,Has savings account
+60,61,1,2,0,1,High,Sector 2,No disease,Has savings account
+61,18,3,1,0,0,Low,Sector 1,No disease,No savings account
+62,5,3,1,0,0,Low,Sector 1,No disease,No savings account
+63,2,3,1,0,1,Low,Sector 1,No disease,Has savings account
+64,16,3,1,0,0,Low,Sector 1,No disease,No savings account
+65,59,3,1,1,1,Low,Sector 1,Disease,Has savings account
+66,22,3,1,0,0,Low,Sector 1,No disease,No savings account
+67,24,1,1,0,1,High,Sector 1,No disease,Has savings account
+68,30,1,1,0,1,High,Sector 1,No disease,Has savings account
+69,46,1,1,0,1,High,Sector 1,No disease,Has savings account
+70,28,1,1,0,0,High,Sector 1,No disease,No savings account
+71,27,1,1,0,1,High,Sector 1,No disease,Has savings account
+72,27,1,1,1,0,High,Sector 1,Disease,No savings account
+73,28,1,1,0,1,High,Sector 1,No disease,Has savings account
+74,52,1,1,1,1,High,Sector 1,Disease,Has savings account
+75,11,3,1,0,1,Low,Sector 1,No disease,Has savings account
+76,6,2,1,0,1,Middle,Sector 1,No disease,Has savings account
+77,46,3,1,0,0,Low,Sector 1,No disease,No savings account
+78,20,2,1,1,1,Middle,Sector 1,Disease,Has savings account
+79,3,1,1,0,1,High,Sector 1,No disease,Has savings account
+80,18,2,1,0,0,Middle,Sector 1,No disease,No savings account
+81,25,2,1,0,0,Middle,Sector 1,No disease,No savings account
+82,6,3,1,0,1,Low,Sector 1,No disease,Has savings account
+83,65,3,1,1,1,Low,Sector 1,Disease,Has savings account
+84,51,3,1,0,1,Low,Sector 1,No disease,Has savings account
+85,39,2,1,0,1,Middle,Sector 1,No disease,Has savings account
+86,8,1,1,0,1,High,Sector 1,No disease,Has savings account
+87,8,2,1,0,0,Middle,Sector 1,No disease,No savings account
+88,14,3,1,0,0,Low,Sector 1,No disease,No savings account
+89,6,3,1,0,0,Low,Sector 1,No disease,No savings account
+90,6,3,1,0,1,Low,Sector 1,No disease,Has savings account
+91,7,3,1,0,0,Low,Sector 1,No disease,No savings account
+92,4,3,1,0,0,Low,Sector 1,No disease,No savings account
+93,8,3,1,0,0,Low,Sector 1,No disease,No savings account
+94,9,2,1,0,0,Middle,Sector 1,No disease,No savings account
+95,32,3,1,1,0,Low,Sector 1,Disease,No savings account
+96,19,3,1,0,0,Low,Sector 1,No disease,No savings account
+97,11,3,1,0,0,Low,Sector 1,No disease,No savings account
+98,35,3,1,0,0,Low,Sector 1,No disease,No savings account

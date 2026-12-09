@@ -1,0 +1,7 @@
+Variable,Type,Coding,Role,Description
+ID,integer,"1..196 (1-98 train, 99-196 validation)",Identifier / split,Person ID
+Age,numeric,years (> 0),Predictor (centered/10 as Age10),Age in years
+SES_Code,categorical,"1=High (ref), 2=Middle, 3=Low","Predictor (SES_Middle, SES_Lower)",Socioeconomic status
+Sector_Code,categorical,"1=Sector 1 (ref), 2=Sector 2",Predictor (Sector2),Geographic sector
+Disease,binary,"0=No disease, 1=Disease",Outcome,Disease outbreak status
+Savings,binary,"0=No savings account, 1=Has savings account",Retained in handoff only,Excluded from assigned models
